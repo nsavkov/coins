@@ -1,0 +1,186 @@
+header{
+    background-image: url("image\ 4.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 800px;
+}
+nav{
+    background-color: gray;
+    padding: 15px 30px ;
+    position: relative;
+    top:300px;
+    display: flex;
+    justify-content: center;
+    width: 723px;
+    margin: auto;
+}
+nav a{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    margin-right: 10px;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+}
+.ua{
+    text-align: center;
+    font-size: 64px;
+    position: relative;
+    top: 350px;
+}
+.pronas{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    align-items: center;
+}
+h1{
+    text-align: center;
+}
+.kards{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+.vidguk{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-left: 50px;
+    margin-bottom: 20px;
+}
+.uaa{
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+footer{
+    display: flex;
+    background-color: gray;
+    padding: 60px;
+    justify-content: space-around;
+    align-items: center;
+}
+.voleybol{
+    width: 100%;
+    position:relative;
+    top: 0
+}
+.lviv{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+    
+}
+.lviv a{
+    text-decoration: none;
+    background-color: gray;
+    padding:12px 20px;
+    color: black;
+}
+.ti{
+    display: flex;
+    justify-content: space-around;
+}
+.ti h2{
+    text-align: left;
+}
+.ti img{
+    width: 454px;
+}
+.seil{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.zsu{
+    background-image: url("Rectangle\ 18.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 565px;
+}
+.zsu p{
+    background-color: gray;
+    position: relative;
+    width: 100%;
+    padding: 20px;
+    top: 120px;
+}
+.f{
+    height: 567px;
+    background-color: rgb(197, 195, 195);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.t{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.r{
+    text-decoration: none;
+    background-color: gray;
+    padding: 12px 24px;
+    color: black;
+}
+.m{
+    display: flex;
+    flex-direction: column;
+    width: 325px;
+
+
+}
+.s{
+    display: flex;
+    justify-content: space-around;
+
+}
+.m a{
+    text-decoration: none;
+    background-color: gray;
+    padding: 12px 24px;
+    color: black;
+    width: 173px;
+    text-align: center;
+
+}
+.q{
+    display: flex;
+    flex-direction:column ;
+    align-items: center;
+
+}
+.q p{
+    text-align: center;
+}
+nav a:hover{
+    border-bottom: 2px solid blue;
+    transition: 0.5s;
+    color: yellow;
+}
+.kards article:hover{
+    border-radius: 15px;
+    box-shadow: 0 0 15px black;
+}
+.lviv a:hover{
+    box-shadow: 0 0 15px blue;
+    background-color: blue;
+}
+.r:hover{
+   box-shadow: 0 0 15px blue;
+    background-color: blue;  
+}
+.m:hover{
+    border-radius: 15px;
+    box-shadow: 0 0 15px black;
+    padding: 20px;
+}
+.m a:hover{
+    box-shadow: 0 0 15px blue;
+    background-color: blue;
+}
